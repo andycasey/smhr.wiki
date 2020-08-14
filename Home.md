@@ -1,5 +1,7 @@
 Welcome to the smhr wiki!
 
+Link: [[Frequently-Asked-Questions]]
+
 # SMHR Instruction Manual
 by Kaitlin Rasmussen, Alex Ji
 
